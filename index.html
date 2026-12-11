@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Un erbario illustrato dei 78 tarocchi Rider–Waite–Smith: simboli e significati al dritto e al rovescio.">
+<title>L’Erbario dei Tarocchi</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="carte.js"></script>
+<script defer src="ambiti.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#mazzo">Salta al mazzo</a>
+<div class="volume" id="inizio">
+  <header>
+    <div class="pond"><img src="assets/laghetto.webp" alt="" width="1440" height="480"></div>
+    <nav aria-label="Navigazione principale">
+      <a href="#inizio">Inizio</a><span aria-hidden="true">❦</span>
+      <a href="#mazzo">Il mazzo</a><span aria-hidden="true">❦</span>
+      <a href="#lettura">Come leggere</a>
+    </nav>
+    <div class="intro">
+      <div class="ornament" aria-hidden="true">❧ <span>✦</span> ☙</div>
+      <p class="eyebrow">Un atlante illustrato del Rider–Waite–Smith</p>
+      <h1>L’Erbario dei Tarocchi</h1>
+      <p class="subtitle">Settantotto carte da osservare, una alla volta.<br>In ogni immagine, un simbolo da cui partire.</p>
+    </div>
+  </header>
+  <main>
+    <section id="mazzo" aria-labelledby="mazzo-title">
+      <div class="section-title"><h2 id="mazzo-title">Sfoglia il mazzo</h2><button class="draw" id="draw" type="button">✧ Pesca una carta</button></div>
+      <div class="controls">
+        <div id="filters" class="filters" role="group" aria-label="Filtra per gruppo"></div>
+        <label class="search"><span class="sr-only">Cerca una carta</span><input id="query" type="search" placeholder="Cerca una carta…"></label>
+      </div>
+      <p id="count" role="status"></p>
+      <div id="cards" class="cards"></div>
+      <noscript>Attiva JavaScript per sfogliare le schede del mazzo.</noscript>
+    </section>
+    <section id="lettura" class="guide" aria-labelledby="guide-title">
+      <div class="ornament" aria-hidden="true">❧ ✦ ☙</div>
+      <h2 id="guide-title">Come leggere le carte</h2>
+      <p>Parti dalla scena. Osserva un gesto, un oggetto o il paesaggio e chiediti che cosa richiama nella tua situazione. Gli Arcani maggiori raccontano grandi passaggi ed esperienze. I minori esplorano la vita quotidiana attraverso quattro semi: Bastoni per l’azione, Coppe per le emozioni, Spade per il pensiero e Denari per le risorse.</p>
+      <p>Al dritto puoi leggere il tema centrale della carta. Al rovescio, prova a chiederti se quel tema è bloccato, vissuto in eccesso o elaborato interiormente. Le schede offrono spunti di riflessione da adattare alla tua domanda.</p>
+    </section>
+  </main>
+  <footer>Illustrazioni del mazzo Rider–Waite–Smith · Pamela Colman Smith</footer>
+</div>
+<dialog id="detail" aria-labelledby="card-title">
+  <button type="button" class="close" aria-label="Chiudi scheda">×</button>
+  <div id="detail-content"></div>
+  <div class="detail-nav"><button id="prev" type="button">Carta precedente</button><button id="next" type="button">Carta successiva</button></div>
+</dialog>
+</body>
+</html>

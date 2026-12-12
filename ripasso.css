@@ -1,0 +1,69 @@
+.ripasso-volume { max-width: 1030px; }
+.ripasso-volume header { border-bottom: 4px double var(--rule); }
+.ripasso-volume .intro h1 { margin-top: .5rem; }
+.ripasso-volume .subtitle { max-width: 34em; margin-inline: auto; }
+.ripasso-volume main { padding-block: 1.4rem; }
+.families {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 125px), 1fr));
+  gap: .55rem;
+  margin: .85rem 0 1.15rem;
+}
+.families button {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: .25rem;
+  min-height: 76px;
+  padding: .5rem;
+  background: #fff9e8;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+}
+.families button[aria-pressed=true] { color: #fff9e8; background: var(--olive); }
+.family-sign { font-size: 1.4rem; line-height: 1; }
+.study {
+  padding: clamp(12px, 3vw, 26px);
+  border: 4px double var(--rule);
+  border-radius: 16px;
+  background: #f9f2d9;
+}
+.study p { line-height: 1.55; }
+#family-note { margin: .6rem 0; }
+.study-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .45rem 1rem;
+  margin: .7rem 0;
+}
+.study-tools p { margin: 0; color: var(--olive); font-weight: bold; }
+.study-tools input { accent-color: var(--olive); }
+.flashcard {
+  display: grid;
+  grid-template-columns: minmax(90px, 155px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(.85rem, 3vw, 1.7rem);
+  margin: 1rem 0;
+  padding: clamp(10px, 3vw, 20px);
+  background: #fffae9;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+}
+.flashcard img { width: 100%; height: auto; border: 3px double var(--rule); border-radius: 6px; }
+.flashcard h3 { margin: 0 0 .45rem; color: var(--rust); font-size: 1.4rem; }
+.study-button {
+  background: #e8e9d1;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  padding: .55rem .85rem;
+}
+.study-button[aria-pressed=true] { background: var(--olive); color: #fff9e8; }
+#study-nav { align-items: center; }
+#study-nav button:disabled { opacity: .55; cursor: default; }
+.ripasso-volume [hidden] { display: none; }
+@media (max-width: 520px) {
+  .flashcard { grid-template-columns: 1fr; }
+  .flashcard img { width: 100px; justify-self: center; }
+}

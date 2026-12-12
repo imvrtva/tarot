@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Memorizza i 78 tarocchi Rider–Waite–Smith per seme e arcani maggiori con carte da ripasso.">
+<title>Ripassa il mazzo · L’Erbario dei Tarocchi</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ripasso.css">
+<script defer src="carte.js"></script>
+<script defer src="ripasso.js"></script>
+</head>
+<body>
+<a class="skip" href="#studio">Salta al ripasso</a>
+<div class="volume ripasso-volume">
+  <header>
+    <nav aria-label="Navigazione principale">
+      <a href="index.html">Inizio</a><span aria-hidden="true">❦</span>
+      <a href="index.html#simboli">Simbologia</a><span aria-hidden="true">❦</span>
+      <a href="ripasso.html" aria-current="page">Ripasso</a>
+    </nav>
+    <div class="intro">
+      <span class="butterfly" aria-hidden="true"></span>
+      <span class="vine" aria-hidden="true"></span>
+      <div class="ornament" aria-hidden="true">❧ ✦ ☙</div>
+      <h1>Ripassa il mazzo</h1>
+      <p class="subtitle">Scegli una famiglia. Guarda l’immagine, racconta il significato a parole tue e poi scopri la risposta.</p>
+    </div>
+  </header>
+  <main id="studio">
+    <h2>Scegli cosa ripassare</h2>
+    <div id="families" class="families" role="group" aria-label="Famiglie del mazzo"></div>
+    <section class="study" aria-labelledby="family-title">
+      <h2 id="family-title"></h2>
+      <p id="family-note"></p>
+      <div class="study-tools">
+        <p id="study-progress" role="status"></p>
+        <label><input id="pending" type="checkbox"> Solo carte da ripassare</label>
+      </div>
+      <article id="flashcard" class="flashcard" aria-labelledby="flash-title">
+        <img id="flash-image" alt="" width="205" height="361">
+        <div>
+          <h3 id="flash-title" tabindex="-1"></h3>
+          <p>Quale gesto, oggetto o paesaggio ti aiuta a ricordare il significato della carta?</p>
+          <button type="button" class="draw" id="reveal" aria-expanded="false" aria-controls="flash-answer">Mostra il significato</button>
+          <div id="flash-answer" hidden>
+            <dl class="orientations">
+              <div><dt>Indizio nell’immagine</dt><dd id="flash-symbol"></dd></div>
+              <div><dt>Al dritto</dt><dd id="flash-upright"></dd></div>
+              <div><dt>Al rovescio</dt><dd id="flash-reversed"></dd></div>
+            </dl>
+            <button type="button" id="remembered" class="study-button" aria-pressed="false">Segna come memorizzata</button>
+          </div>
+        </div>
+      </article>
+      <div id="flash-empty" hidden>
+        <p>Hai segnato tutte le carte di questa famiglia come memorizzate.</p>
+        <button type="button" id="show-all" class="study-button">Mostra tutte le carte</button>
+      </div>
+      <div id="study-nav" class="detail-nav" aria-label="Sfoglia le carte">
+        <button id="flash-prev" type="button">Precedente</button>
+        <span id="flash-position" aria-live="polite"></span>
+        <button id="flash-next" type="button">Successiva</button>
+      </div>
+    </section>
+    <noscript>Attiva JavaScript per ripassare le carte.</noscript>
+  </main>
+  <footer>
+    <span class="seal" aria-hidden="true"></span>
+    Illustrazioni del mazzo Rider–Waite–Smith · Pamela Colman Smith
+  </footer>
+</div>
+</body>
+</html>

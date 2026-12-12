@@ -183,3 +183,59 @@ dialog::backdrop { background: #262f22a8; }
   .butterfly { left: 11px; top: 4px; width: 39px; }
   .vine { right: 8px; top: 0; width: 22px; height: 61px; }
 }
+
+.symbol-atlas {
+  margin: 42px auto 0;
+  padding: clamp(14px, 3vw, 30px);
+  border: 4px double var(--rule);
+  border-radius: 20px;
+  background: linear-gradient(155deg, #f8f2d9, #fff8e6 52%, #eeefd9);
+}
+.symbol-atlas > h2 { margin: .35rem 0 .65rem; }
+.symbol-atlas p { line-height: 1.55; }
+.symbol-picker { display: block; font-weight: bold; color: var(--olive); margin-bottom: .35rem; }
+#symbol-picker {
+  font: inherit;
+  color: var(--ink);
+  background: #fffae9;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  width: min(100%, 19rem);
+  padding: .65rem .8rem;
+}
+#symbol-lesson h3 { margin: 1.2rem 0 .35rem; font-size: 1.55rem; font-weight: normal; color: var(--rust); }
+.symbol-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 12px;
+}
+.symbol-example {
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: #fff9e8;
+  padding: 14px;
+}
+.symbol-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .55rem;
+  margin: 0 auto;
+  border: 0;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.symbol-card img { width: 90px; height: auto; border: 3px double var(--rule); border-radius: 4px; }
+.symbol-example h4 { margin: .85rem 0 .3rem; color: var(--rust); }
+.symbol-example p { margin: 0; }
+.symbol-quiz { margin: 1.4rem 0 0; min-width: 0; border: 1px solid var(--rule); border-radius: 12px; }
+.symbol-quiz legend { color: var(--rust); font-weight: bold; padding-inline: .4rem; }
+.symbol-answers { display: flex; flex-wrap: wrap; gap: .5rem; }
+.symbol-answers button { border: 1px solid var(--rule); border-radius: 18px; padding: .5rem .75rem; background: #fff9e8; }
+.symbol-answers button[aria-pressed=true] { background: var(--olive); color: #fff9e8; }
+.symbol-feedback:empty { margin: 0; }
+.symbol-feedback { margin: .8rem 0 0; }
+@media (max-width: 520px) {
+  nav { padding-inline: .5rem; gap: .1rem .5rem; }
+}

@@ -9,6 +9,8 @@
 <script defer src="carte.js"></script>
 <script defer src="ambiti.js"></script>
 <script defer src="app.js"></script>
+<script defer src="simboli.js"></script>
+<script defer src="atlante.js"></script>
 </head>
 <body>
 <a class="skip" href="#mazzo">Salta al mazzo</a>
@@ -18,7 +20,9 @@
     <nav aria-label="Navigazione principale">
       <a href="#inizio">Inizio</a><span aria-hidden="true">❦</span>
       <a href="#mazzo">Il mazzo</a><span aria-hidden="true">❦</span>
-      <a href="#lettura">Come leggere</a>
+      <a href="#simboli">Simbologia</a><span aria-hidden="true">❦</span>
+      <a href="#lettura">Come leggere</a><span aria-hidden="true">❦</span>
+      <a href="ripasso.html">Ripasso</a>
     </nav>
     <div class="intro">
       <span class="butterfly" aria-hidden="true"></span>
@@ -39,6 +43,15 @@
       <p id="count" role="status"></p>
       <div id="cards" class="cards"></div>
       <noscript>Attiva JavaScript per sfogliare le schede del mazzo.</noscript>
+    </section>
+    <section id="simboli" class="symbol-atlas" aria-labelledby="symbol-title">
+      <div class="ornament" aria-hidden="true">❧ ✦ ☙</div>
+      <h2 id="symbol-title">Atlante dei simboli</h2>
+      <p>Scegli un simbolo e confronta le illustrazioni. Nota dove compare, chi lo usa e cosa gli succede. Poi prova a riconoscere la carta dalla sua lettura.</p>
+      <label class="symbol-picker" for="symbol-picker">Simbolo da esplorare</label>
+      <select id="symbol-picker"></select>
+      <div id="symbol-lesson"></div>
+      <noscript>Attiva JavaScript per esplorare l’atlante.</noscript>
     </section>
     <section id="lettura" class="guide" aria-labelledby="guide-title">
       <div class="ornament" aria-hidden="true">❧ ✦ ☙</div>

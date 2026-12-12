@@ -11,7 +11,12 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; min-height: 100vh; background: repeating-linear-gradient(45deg, #0000 0 25px, #eef2cf20 25px 26px, #0000 26px 52px), radial-gradient(ellipse at top, #d6dac0, #8b9b80 1150px); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(#e9ead345, #e1e4c535),
+    #a6af96 url("assets/decorazioni/giardino.jpg") center / cover fixed;
+}
 button, input { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 button { cursor: pointer; color: inherit; }
@@ -20,8 +25,21 @@ a { color: inherit; }
 .skip { position: absolute; top: 0; left: 1rem; transform: translateY(-110%); padding: .8rem; background: var(--paper); z-index: 2; }
 .skip:focus { transform: none; }
 .volume { max-width: 1152px; margin: 26px auto; padding: 14px; background: radial-gradient(ellipse at top, #fff8e4, var(--paper) 60%, #eee4c6); border: 5px double #6f7654; border-radius: 25px 25px 17px 17px; box-shadow: 0 12px 35px #333b2850, inset 0 0 0 5px #b5ba8e80; }
-.pond { border: 5px double var(--olive); border-radius: 13px 13px 44% 44% / 13px 13px 8% 8%; overflow: hidden; background: #bcc7ac; }
-.pond img { width: 100%; height: auto; aspect-ratio: 3; object-fit: cover; object-position: center 57%; display: block; }
+.cover {
+  border: 5px double var(--olive);
+  border-radius: 13px 13px 42% 42% / 13px 13px 7% 7%;
+  overflow: hidden;
+  background: #d7d9bb;
+}
+.cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.85;
+  object-fit: cover;
+  object-position: center 45%;
+}
+header { position: relative; }
 nav { margin: 10px 0 0; min-height: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: clamp(.5rem, 3vw, 2rem); background: var(--olive); border: 4px double #d5cea2; border-radius: 48px; color: #fff7db; }
 nav a { padding: .55rem 0; text-decoration: none; font-variant: small-caps; font-size: clamp(1rem, 2vw, 1.26rem); }
 nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
@@ -72,7 +90,7 @@ dialog::backdrop { background: #262f22a8; }
 @media (max-width: 1190px) { .volume { margin: 15px; } }
 @media (max-width: 520px) {
   .volume { margin: 7px; padding: 8px; }
-  .pond img { aspect-ratio: 2.85; }
+  .cover img { aspect-ratio: 1.85; }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .detail { grid-template-columns: 1fr; }
   .detail img { width: 120px; justify-self: center; }
@@ -106,3 +124,62 @@ dialog::backdrop { background: #262f22a8; }
 .orientations > div { padding: .65rem 0; border-top: 1px solid #d6cfad; }
 .orientations dt { color: var(--olive); font-weight: bold; margin-bottom: .2rem; }
 .orientations dd { margin: 0; line-height: 1.55; }
+
+.intro {
+  position: relative;
+  padding-inline: clamp(42px, 12%, 145px);
+  background: radial-gradient(ellipse at center, #fff8e4, #fff8e400 76%);
+}
+.butterfly, .vine, .seal, .guide::before, .intro::before, .intro::after {
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  background-repeat: no-repeat;
+}
+.butterfly, .vine, .intro::before, .intro::after { position: absolute; }
+.butterfly {
+  width: clamp(52px, 12vw, 130px);
+  aspect-ratio: 1;
+  left: clamp(12px, 4%, 50px);
+  top: 18%;
+  transform: rotate(-12deg);
+  background: url("assets/decorazioni/farfalla.jpg") center / 117% auto no-repeat;
+}
+.vine {
+  width: clamp(31px, 7vw, 65px);
+  height: 94%;
+  top: 3%;
+  right: clamp(14px, 4%, 46px);
+  transform: scaleX(-1);
+  background: url("assets/decorazioni/tralcio.jpg") 49% 0 / auto 110% no-repeat;
+}
+.intro::before, .intro::after {
+  content: "";
+  inset-block: 12px;
+  width: 21px;
+  background: url("assets/decorazioni/pizzo.jpg") 49% center / auto 184px repeat-y;
+  opacity: .8;
+}
+.intro::before { left: 0; }
+.intro::after { right: 0; transform: scaleX(-1); }
+.guide::before {
+  content: "";
+  display: block;
+  width: 76px;
+  aspect-ratio: .95;
+  margin: 0 auto .65rem;
+  transform: rotate(8deg);
+  background: url("assets/decorazioni/francobollo.jpg") 49% 52% / 232% auto no-repeat;
+}
+.seal {
+  display: block;
+  width: 51px;
+  aspect-ratio: 1;
+  margin: 0 auto .45rem;
+  background: url("assets/decorazioni/sigillo.jpg") center / 112% auto no-repeat;
+}
+@media (max-width: 520px) {
+  .intro { padding-inline: 19px; }
+  .intro::before, .intro::after { width: 12px; background-size: auto 105px; }
+  .butterfly { left: 11px; top: 4px; width: 39px; }
+  .vine { right: 8px; top: 0; width: 22px; height: 61px; }
+}

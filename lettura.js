@@ -3,6 +3,7 @@ const picker = document.querySelector("#pick-card");
 const orientation = document.querySelector("#pick-orientation");
 const list = document.querySelector("#reading-cards");
 const status = document.querySelector("#reading-status");
+const spread = document.querySelector("#spread");
 const cardsById = new Map(mazzo.map(card => [card.id, card]));
 const labels = ["Amore", "Finanze", "Carriera"];
 const reading = [];
@@ -32,6 +33,7 @@ function renderMeanings(card, side, includeContext = false) {
 }
 
 function renderReading() {
+  renderSpread(reading.map(({ id, side }) => ({ card: cardsById.get(id), side })), spread);
   list.innerHTML = reading.map(({ id, side }, index) => {
     const card = cardsById.get(id);
     const opposite = side === "dritto" ? "rovescio" : "dritto";

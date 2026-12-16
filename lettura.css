@@ -49,3 +49,18 @@
 .reading-actions { display: flex; flex-wrap: wrap; gap: .4rem; border-top: 1px solid var(--rule); padding-top: .75rem; }
 .reading-actions button { padding: .35rem .65rem; background: #f7eed4; border: 1px solid var(--rule); border-radius: 16px; }
 .reading-actions button:disabled { opacity: .5; cursor: default; }
+
+#spread {
+  margin-block: 1.15rem;
+  padding: clamp(14px, 3vw, 26px);
+  border: 4px double var(--rule);
+  border-radius: 14px;
+  background: #fff9e8;
+  line-height: 1.55;
+}
+#spread h3 { margin: 1rem 0 .35rem; color: var(--rust); }
+.spread-note { margin: .5rem 0; color: var(--olive); }
+.spread-links { padding-inline-start: 1.35rem; }
+.spread-links li { margin-bottom: .85rem; }
+.spread-links h4 { margin: 0 0 .35rem; color: var(--olive); }
+#spread p { margin-bottom: .5rem; }

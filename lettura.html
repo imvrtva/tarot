@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La tua lettura · L’Erbario dei Tarocchi</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="lettura.css">
+<script defer src="carte.js"></script>
+<script defer src="ambiti.js"></script>
+<script defer src="lettura.js"></script>
+</head>
+<body>
+<a class="skip" href="#stesa">Salta alla lettura</a>
+<div class="volume">
+  <header>
+    <nav aria-label="Navigazione principale">
+      <a href="index.html">Inizio</a><span aria-hidden="true">❦</span>
+      <a href="ripasso.html">Ripasso</a><span aria-hidden="true">❦</span>
+      <a href="lettura.html" aria-current="page">La tua lettura</a>
+    </nav>
+    <div class="intro">
+      <span class="butterfly" aria-hidden="true"></span>
+      <span class="vine" aria-hidden="true"></span>
+      <div class="ornament" aria-hidden="true">❧ ✦ ☙</div>
+      <h1>La tua lettura</h1>
+      <p class="subtitle">Aggiungi le carte nell’ordine in cui sono uscite e confronta i significati sullo stesso tavolo.</p>
+    </div>
+  </header>
+  <main id="stesa">
+    <form id="add-card" class="reading-form">
+      <label>Carta estratta<select id="pick-card" required><option value="">Scegli una carta</option></select></label>
+      <label>Orientamento<select id="pick-orientation"><option value="dritto">Al dritto</option><option value="rovescio">Al rovescio</option></select></label>
+      <button class="draw" type="submit">Aggiungi alla lettura</button>
+    </form>
+    <p id="reading-status" role="status"></p>
+    <ol id="reading-cards" class="reading-cards" aria-label="Carte della lettura"></ol>
+    <noscript>Attiva JavaScript per comporre la lettura.</noscript>
+  </main>
+  <footer><span class="seal" aria-hidden="true"></span>Illustrazioni del mazzo Rider–Waite–Smith · Pamela Colman Smith</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+.reading-form, .reading-card {
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: #fff9e8;
+  padding: clamp(12px, 2.5vw, 22px);
+}
+.reading-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .75rem;
+  border: 4px double var(--rule);
+}
+.reading-form label {
+  display: grid;
+  gap: .35rem;
+  flex: 1 1 160px;
+  color: var(--olive);
+  font-weight: bold;
+}
+.reading-form label:first-child { flex-basis: 210px; }
+.reading-form select {
+  min-width: 0;
+  padding: .55rem;
+  font: inherit;
+  font-weight: normal;
+  color: var(--ink);
+  background: #fffcf0;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+#reading-status { margin: 1rem 0; color: var(--olive); }
+.reading-cards {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  align-items: start;
+  gap: 1rem;
+}
+.reading-card { line-height: 1.55; }
+.reading-card header { display: flex; align-items: center; gap: .85rem; margin-bottom: 1rem; }
+.reading-card img { width: 70px; height: auto; border: 3px double var(--rule); border-radius: 4px; }
+.reading-card img.reversed { rotate: 180deg; }
+.reading-card h2 { font-size: 1.45rem; line-height: 1.15; }
+.reading-card h3 { margin: .75rem 0 .25rem; color: var(--rust); font-size: 1.1rem; }
+.reading-card summary { cursor: pointer; color: var(--olive); font-weight: bold; }
+.reading-card details { margin: .85rem 0; }
+.reading-actions { display: flex; flex-wrap: wrap; gap: .4rem; border-top: 1px solid var(--rule); padding-top: .75rem; }
+.reading-actions button { padding: .35rem .65rem; background: #f7eed4; border: 1px solid var(--rule); border-radius: 16px; }
+.reading-actions button:disabled { opacity: .5; cursor: default; }
